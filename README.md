@@ -42,3 +42,19 @@ The system works on the principle of echo ranging.
 **Ashutosh Kumar**
 B.Tech, Electronics and Instrumentation Engineering
 NIT Agartala
+
+
+
+My Ultrasonic Distance Detector System project demonstrates real-time distance measurement using an ultrasonic sensor.
+
+Project Photograph
+
+The photograph of my working project is uploaded in this repository.
+
+Project Video
+
+The demonstration video is uploaded in this repository.
+
+Arduino Source Code
+
+The Arduino source code is available in this repository.
