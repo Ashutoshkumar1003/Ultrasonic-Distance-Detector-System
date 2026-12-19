@@ -47,7 +47,7 @@ NIT Agartala
 
 ## Project Photograph
 
-![Ultrasonic Distance Detector](image_ultrasonic%20distance%20detector%20system.jpeg)
+![Ultrasonic Distance Detector](image ultrasonic distance ditector system.jpeg)
 
 ## Project Demonstration
 
