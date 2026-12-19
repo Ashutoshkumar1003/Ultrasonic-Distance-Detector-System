@@ -45,16 +45,14 @@ NIT Agartala
 
 
 
-My Ultrasonic Distance Detector System project demonstrates real-time distance measurement using an ultrasonic sensor.
+## Project Photograph
 
-Project Photograph
+![Ultrasonic Distance Detector](image_ultrasonic%20distance%20detector%20system.jpeg)
 
-The photograph of my working project is uploaded in this repository.
+## Project Demonstration
 
-Project Video
+[▶️ Watch My Project Video](ultrasonic%20distance%20detector%20system.mp4)
 
-The demonstration video is uploaded in this repository.
+## Arduino Source Code
 
-Arduino Source Code
-
-The Arduino source code is available in this repository.
+[View Arduino Code](ultrasonic_distance_detector.ino).
