@@ -47,12 +47,12 @@ NIT Agartala
 
 ## Project Photograph
 
-![Ultrasonic Distance Detector](image ultrasonic distance ditector system.jpeg)
+![Ultrasonic Distance Detector](image%20ultrasonic%20distance%20ditector%20system.jpeg)
 
 ## Project Demonstration
 
-[▶️ Watch My Project Video](ultrasonic%20distance%20detector%20system.mp4)
+[▶️ Watch My Project Video](ultrasonic%20distance%20ditector%20system.mp4)
 
 ## Arduino Source Code
 
-[View Arduino Code](ultrasonic_distance_detector.ino).
+[View Arduino Code](ultrasonic_distance_ditector.ino)
